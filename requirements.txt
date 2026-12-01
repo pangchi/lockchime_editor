@@ -1,0 +1,4 @@
+numpy
+scipy
+tkinterdnd2
+miniaudio
